@@ -10,10 +10,10 @@
   <Identification>
     <ShortName>TenderEnvelopeTypeCode</ShortName>
     <LongName>C&#243;digos de tipos de sobres de oferta</LongName>
-    <Version>2.08</Version>
+    <Version>2.13</Version>
     <CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:TenderEnvelopeTypeCode</CanonicalUri>
-    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:TenderEnvelopeTypeCode-2.08</CanonicalVersionUri>
-    <LocationUri>http://contrataciondelestado.es/codice/cl/2.08/TenderEnvelopeTypeCode-2.08.gc</LocationUri>
+    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:TenderEnvelopeTypeCode-2.13</CanonicalVersionUri>
+    <LocationUri>http://contrataciondelestado.es/codice/cl/2.13/TenderEnvelopeTypeCode-2.13.gc</LocationUri>
   </Identification>
   <ColumnSet>
     <Column Id="code" Use="required">
@@ -182,7 +182,29 @@
       </Value>
     </Row>
 
+	    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>14</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Administrativo - de Identificación</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Administrative - Identification</SimpleValue>
+      </Value>
+    </Row>
 	
+		    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>17</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Contrato de modificación</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Contract Amendment</SimpleValue>
+      </Value>
+    </Row>
 
   </SimpleCodeList>
 </gc:CodeList>

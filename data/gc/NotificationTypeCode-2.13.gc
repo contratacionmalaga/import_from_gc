@@ -2,7 +2,7 @@
 <!-- 
 
 		  CODICE2 Genericode File NotificationTypeCode
-          Direccion General del Patrimonio del Estado
+          Dirección General del Patrimonio del Estado
 		  
 
      -->
@@ -10,10 +10,10 @@
   <Identification>
     <ShortName>NotificationTypeCode</ShortName>
     <LongName>C&#243;digos de Tipos de Comunicaciones</LongName>
-    <Version>2.07</Version>
+    <Version>2.13</Version>
     <CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:NotificationTypeCode</CanonicalUri>
-    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:NotificationTypeCode-2.07</CanonicalVersionUri>
-    <LocationUri>http://contrataciondelestado.es/codice/cl/2.07/NotificationTypeCode-2.07.gc</LocationUri>
+    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:NotificationTypeCode-2.13</CanonicalVersionUri>
+    <LocationUri>http://contrataciondelestado.es/codice/cl/2.13/NotificationTypeCode-2.13.gc</LocationUri>
   </Identification>
   <ColumnSet>
     <Column Id="code" Use="required">
@@ -104,6 +104,22 @@
       </Value>
       <Value ColumnRef="nombre">
         <SimpleValue>Notificación de adjudicación</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>DOC_MOD_COM</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Comunicación de modificación de contrato</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>DOC_CRN_COM</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Comunicación de prórroga de contrato</SimpleValue>
       </Value>
     </Row>
   </SimpleCodeList>

@@ -1,9 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- 
 
-          CODICE2 Genericode File CPV
+		  CODICE2 Genericode File CPV
           Direccion General del Patrimonio del Estado
-          
+		  
+		  Cambios con respecto a la versión anterior (CPV2007-1.04.gc):      
+          - Se ha modificado la descripción de los siguientes códigos:
+             18443000
+             18443100
+             18443300
+             45241100
+             45241200
+             45241300
+             45241400
+             45241500
+
 
      -->
 <gc:CodeList xsi:schemaLocation="http://docs.oasis-open.org/codelist/ns/genericode/1.0/ http://docs.oasis-open.org/codelist/cs-genericode-1.0/xsd/genericode.xsd" xmlns:gc="http://docs.oasis-open.org/codelist/ns/genericode/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
@@ -11,7 +22,7 @@
     <ShortName>CPV</ShortName>
     <LongName xml:lang="en">Common Procurement Vocabulary 2008</LongName>
     <LongName xml:lang="es">Vocabulario Com&#250;n para definir el objeto de un contrato 2008</LongName>
-    <LongName Identifier="listID">DGPE 25</LongName>
+	<LongName Identifier="listID">DGPE 25</LongName>
     <Version>2.04</Version>
     <CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:CPV2008</CanonicalUri>
     <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:CPV2008-2.04</CanonicalVersionUri>
@@ -81017,7 +81028,7 @@
         <SimpleValue>Paquetes de software de depuraci&#243;n.</SimpleValue>
       </Value>
       <Value ColumnRef="name">
-        <SimpleValue>Debuggerging software package.</SimpleValue>
+        <SimpleValue>Debugging software package.</SimpleValue>
       </Value>
     </Row>
     <Row>
@@ -92490,7 +92501,7 @@
         <SimpleValue>Servicios de desarrollo de software de depuraci&#243;n.</SimpleValue>
       </Value>
       <Value ColumnRef="name">
-        <SimpleValue>Debuggerging software development services.</SimpleValue>
+        <SimpleValue>Debugging software development services.</SimpleValue>
       </Value>
     </Row>
     <Row>

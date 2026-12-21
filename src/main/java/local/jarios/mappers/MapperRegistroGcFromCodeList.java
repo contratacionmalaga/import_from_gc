@@ -57,14 +57,13 @@ public final class MapperRegistroGcFromCodeList {
   private static void agregarRegistro(List<RegistroGc> listaRegistrosGc, Row row, UUID logId) {
     String code = null;
     String nombre = null;
+    String name = null;
 
     for (Value value : row.getValues()) {
       switch (value.getColumnRef()) {
         case Constantes.VALUE_CODE -> code = value.getSimpleValue();
         case Constantes.VALUE_NOMBRE -> nombre = value.getSimpleValue();
-        case Constantes.VALUE_NAME -> {
-          // Columna ignorada de forma intencionada.
-        }
+        case Constantes.VALUE_NAME -> name = value.getSimpleValue();
         default ->
             log.debug(
                 "Columna no reconocida: ColumnRef='{}', Valor='{}'",
@@ -73,7 +72,10 @@ public final class MapperRegistroGcFromCodeList {
       }
     }
 
-    if (code == null || nombre == null) {
+    if (nombre == null || nombre.isBlank()) {
+      nombre = name;
+    }
+    if (code == null || code.isBlank() || nombre == null || nombre.isBlank()) {
       log.warn("Fila con valores incompletos: code='{}', nombre='{}'. Se omitira.", code, nombre);
       return;
     }

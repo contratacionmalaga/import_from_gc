@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="ISO-8859-1"?>
+ï»¿<?xml version="1.0" encoding="UTF-8"?>
 <!--
    =========================================================
    
-   Lista de códigos definida por la DGPE en el marco del proyecto CODICE
+   Lista de cÃ³digos definida por la DGPE en el marco del proyecto CODICE
    
    =========================================================
 -->
@@ -10,14 +10,14 @@
    <Identification>
       <ShortName>LanguagePresentationCode</ShortName>
       <LongName xml:lang="en">Language</LongName>
-	  <LongName xml:lang="es">Lenguaje de Presentación</LongName>
+	  <LongName xml:lang="es">Lenguaje de PresentaciÃ³n</LongName>
 		<LongName Identifier="listID">DGPE 29</LongName>
-		<Version>2007</Version>
+		<Version>2.13</Version>
 		<CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:LanguagePresentationCode</CanonicalUri>
-		<CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:LanguagePresentationCode-1.04</CanonicalVersionUri>
-		<LocationUri>http://contrataciondelestado.es/codice/cl/1.04/LanguagePresentationCode-1.04.gc</LocationUri>
+		<CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:LanguagePresentationCode-2.13</CanonicalVersionUri>
+		<LocationUri>http://contrataciondelestado.es/codice/cl/2.13/LanguagePresentationCode-2.13.gc</LocationUri>
 		<Agency>
-			<LongName xml:lang="es">Dirección General del Patrimonio del Estado</LongName>
+			<LongName xml:lang="es">DirecciÃ³n General del Patrimonio del Estado</LongName>
 		</Agency>
    </Identification>
    <ColumnSet>
@@ -47,7 +47,7 @@
             <SimpleValue>Spanish</SimpleValue>
          </Value>
          <Value ColumnRef="nombre">
-            <SimpleValue>Español</SimpleValue>
+            <SimpleValue>EspaÃ±ol</SimpleValue>
          </Value>
       </Row>
       <Row>
@@ -55,10 +55,10 @@
             <SimpleValue>ca</SimpleValue>
          </Value>
          <Value ColumnRef="name">
-            <SimpleValue>Catalán</SimpleValue>
+            <SimpleValue>Catalan</SimpleValue>
          </Value>
          <Value ColumnRef="nombre">
-            <SimpleValue>Catalán</SimpleValue>
+            <SimpleValue>CatalÃ¡n</SimpleValue>
          </Value>
       </Row>
       <Row>
@@ -66,7 +66,7 @@
             <SimpleValue>eu</SimpleValue>
          </Value>
          <Value ColumnRef="name">
-            <SimpleValue>Euskera</SimpleValue>
+            <SimpleValue>Basque</SimpleValue>
          </Value>
          <Value ColumnRef="nombre">
             <SimpleValue>Euskera</SimpleValue>
@@ -77,7 +77,7 @@
             <SimpleValue>gl</SimpleValue>
          </Value>
          <Value ColumnRef="name">
-            <SimpleValue>Gallego</SimpleValue>
+            <SimpleValue>Galician</SimpleValue>
          </Value>
          <Value ColumnRef="nombre">
             <SimpleValue>Gallego</SimpleValue>
@@ -91,8 +91,30 @@
             <SimpleValue>English</SimpleValue>
          </Value>
          <Value ColumnRef="nombre">
-            <SimpleValue>Ingles</SimpleValue>
+            <SimpleValue>InglÃ©s</SimpleValue>
+         </Value>
+      </Row>
+	 <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>fr</SimpleValue>
+         </Value>
+         <Value ColumnRef="name">
+            <SimpleValue>French</SimpleValue>
+         </Value>
+         <Value ColumnRef="nombre">
+            <SimpleValue>FrancÃ©s</SimpleValue>
          </Value>
       </Row>	  
+	 <Row>
+         <Value ColumnRef="code">
+            <SimpleValue>oc-aranes</SimpleValue>
+         </Value>
+         <Value ColumnRef="name">
+            <SimpleValue>Aranese</SimpleValue>
+         </Value>
+         <Value ColumnRef="nombre">
+            <SimpleValue>AranÃ©s</SimpleValue>
+         </Value>
+      </Row>	
     </SimpleCodeList>
 </gc:CodeList>

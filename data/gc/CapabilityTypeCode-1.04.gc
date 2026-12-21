@@ -17,7 +17,7 @@
 		<Version>2006</Version>
 		<CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:CapabilityTypeCode</CanonicalUri>
 		<CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:CapabilityTypeCode-1.04</CanonicalVersionUri>
-		<LocationUri>http://contrataciondelestado.es/codice/clv/1.04/CapabilityTypeCode-1.04.gc</LocationUri>
+		<LocationUri>http://contrataciondelestado.es/codice/cl/1.04/CapabilityTypeCode-1.04.gc</LocationUri>
 		<Agency>
 			<LongName xml:lang="es">Direccion General del Patrimonio del Estado</LongName>
 		</Agency>

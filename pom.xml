@@ -4,11 +4,11 @@
   <parent>
     <groupId>local.jarios</groupId>
     <artifactId>jarios-parent</artifactId>
-    <version>1.0.15</version>
+    <version>3.0.1</version>
     <relativePath>../jarios-parent/pom.xml</relativePath>
   </parent>
   <artifactId>import-from-gc</artifactId>
-  <version>6.3.0</version>
+  <version>6.4.0</version>
   <packaging>jar</packaging>
   <repositories>
     <repository>
@@ -41,15 +41,40 @@
     <!-- Por defecto usa la versión completa -->
     <final.name>${project.artifactId}-${version.trimmed}</final.name>
     <exec.mainClass>local.jarios.ImportFromGc</exec.mainClass>
-    <!-- Mismas versiones de helpers que import_from_opendata. -->
-    <encrypt-helper.version>7.1.0</encrypt-helper.version>
-    <email-helper.version>6.2.0</email-helper.version>
-    <property-helper.version>6.1.0</property-helper.version>
-    <version-helper.version>6.2.0</version-helper.version>
-    <!-- Centralización de versiones -->
-    <!-- Thresholds -->
+    <!-- Las versiones de los helpers se eligen en cada importador desde jarios-parent 3.0.0. -->
+    <email-helper.version>6.6.0</email-helper.version>
+    <encrypt-helper.version>7.2.0</encrypt-helper.version>
+    <property-helper.version>6.2.0</property-helper.version>
+    <version-helper.version>6.3.0</version-helper.version>
     <checkstyle.max.violations>0</checkstyle.max.violations>
   </properties>
+  <!-- Maven no propaga la gestión de las dependencias transitivas de Graph desde email-helper. -->
+  <dependencyManagement>
+    <dependencies>
+      <!-- Okio 3.6.0 aún depende del JAR kotlin-stdlib-common 1.9.10. -->
+      <dependency>
+        <groupId>com.squareup.okio</groupId>
+        <artifactId>okio</artifactId>
+        <version>3.18.2</version>
+      </dependency>
+      <!-- Alinea las bibliotecas de Kotlin que incorporan OkHttp y Okio. -->
+      <dependency>
+        <groupId>org.jetbrains.kotlin</groupId>
+        <artifactId>kotlin-bom</artifactId>
+        <version>2.5.0</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+      <!-- Kiota 1.9.2 incorpora OpenTelemetry 1.60.1, afectado por GHSA-rcgg-9c38-7xpx. -->
+      <dependency>
+        <groupId>io.opentelemetry</groupId>
+        <artifactId>opentelemetry-bom</artifactId>
+        <version>1.69.1</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
   <dependencies>
     <!-- Fichero JAXB -->
     <dependency>
@@ -102,18 +127,22 @@
     <dependency>
       <groupId>local.jarios</groupId>
       <artifactId>encrypt-helper</artifactId>
+      <version>${encrypt-helper.version}</version>
     </dependency>
     <dependency>
       <groupId>local.jarios</groupId>
       <artifactId>version-helper</artifactId>
+      <version>${version-helper.version}</version>
     </dependency>
     <dependency>
       <groupId>local.jarios</groupId>
       <artifactId>email-helper</artifactId>
+      <version>${email-helper.version}</version>
     </dependency>
     <dependency>
       <groupId>local.jarios</groupId>
       <artifactId>properties-helper</artifactId>
+      <version>${property-helper.version}</version>
     </dependency>
     <!-- Fin de componenetes personales -->
     <dependency>
@@ -177,6 +206,15 @@
     <!-- Nombre del JAR por defecto (incluye -SNAPSHOT si aplica) -->
     <finalName>${final.name}</finalName>
     <plugins>
+      <plugin>
+        <groupId>org.owasp</groupId>
+        <artifactId>dependency-check-maven</artifactId>
+        <configuration>
+          <suppressionFiles>
+            <suppressionFile>${project.basedir}/src/owasp/suppressions.xml</suppressionFile>
+          </suppressionFiles>
+        </configuration>
+      </plugin>
       <!-- Code style checking -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
@@ -279,25 +317,6 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-clean-plugin</artifactId>
-      </plugin>
-      <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-enforcer-plugin</artifactId>
-        <executions>
-          <execution>
-            <id>enforce-maven</id>
-            <goals>
-              <goal>enforce</goal>
-            </goals>
-            <configuration>
-              <rules>
-                <requireMavenVersion>
-                  <version>${maven.minimum.version}</version>
-                </requireMavenVersion>
-              </rules>
-            </configuration>
-          </execution>
-        </executions>
       </plugin>
       <plugin>
         <groupId>org.codehaus.mojo</groupId>

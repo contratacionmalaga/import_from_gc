@@ -31,7 +31,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAA</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Petroleum tax</SimpleValue>
       </Value>
     </Row>
@@ -39,7 +39,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAB</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Provisional countervailing duty cash</SimpleValue>
       </Value>
     </Row>
@@ -47,7 +47,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAC</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Provisional countervailing duty bond</SimpleValue>
       </Value>
     </Row>
@@ -55,7 +55,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAD</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Tobacco tax</SimpleValue>
       </Value>
     </Row>
@@ -63,7 +63,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAE</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Energy fee</SimpleValue>
       </Value>
     </Row>
@@ -71,7 +71,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAF</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Coffee tax</SimpleValue>
       </Value>
     </Row>
@@ -79,7 +79,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAG</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Harmonised sales tax, Canadian</SimpleValue>
       </Value>
     </Row>
@@ -87,7 +87,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAH</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Quebec sales tax</SimpleValue>
       </Value>
     </Row>
@@ -95,7 +95,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAI</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Canadian provincial sales tax</SimpleValue>
       </Value>
     </Row>
@@ -103,7 +103,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAJ</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Tax on replacement part</SimpleValue>
       </Value>
     </Row>
@@ -111,7 +111,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAK</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Mineral oil tax</SimpleValue>
       </Value>
     </Row>
@@ -119,7 +119,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AAL</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Special tax</SimpleValue>
       </Value>
     </Row>
@@ -127,7 +127,7 @@
       <Value ColumnRef="code">
         <SimpleValue>ADD</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Anti-dumping duty</SimpleValue>
       </Value>
     </Row>
@@ -135,7 +135,7 @@
       <Value ColumnRef="code">
         <SimpleValue>BOL</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Stamp duty (Imposta di Bollo)</SimpleValue>
       </Value>
     </Row>
@@ -143,7 +143,7 @@
       <Value ColumnRef="code">
         <SimpleValue>CAP</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Agricultural levy</SimpleValue>
       </Value>
     </Row>
@@ -151,7 +151,7 @@
       <Value ColumnRef="code">
         <SimpleValue>CAR</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Car tax</SimpleValue>
       </Value>
     </Row>
@@ -159,7 +159,7 @@
       <Value ColumnRef="code">
         <SimpleValue>COC</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Paper consortium tax (Italy)</SimpleValue>
       </Value>
     </Row>
@@ -167,7 +167,7 @@
       <Value ColumnRef="code">
         <SimpleValue>CST</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Commodity specific tax</SimpleValue>
       </Value>
     </Row>
@@ -175,7 +175,7 @@
       <Value ColumnRef="code">
         <SimpleValue>CUD</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Customs duty</SimpleValue>
       </Value>
     </Row>
@@ -183,7 +183,7 @@
       <Value ColumnRef="code">
         <SimpleValue>CVD</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Countervailing duty</SimpleValue>
       </Value>
     </Row>
@@ -191,7 +191,7 @@
       <Value ColumnRef="code">
         <SimpleValue>ENV</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Environmental tax</SimpleValue>
       </Value>
     </Row>
@@ -199,7 +199,7 @@
       <Value ColumnRef="code">
         <SimpleValue>EXC</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Excise duty</SimpleValue>
       </Value>
     </Row>
@@ -207,7 +207,7 @@
       <Value ColumnRef="code">
         <SimpleValue>EXP</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Agricultural export rebate</SimpleValue>
       </Value>
     </Row>
@@ -215,7 +215,7 @@
       <Value ColumnRef="code">
         <SimpleValue>FET</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Federal excise tax</SimpleValue>
       </Value>
     </Row>
@@ -223,7 +223,7 @@
       <Value ColumnRef="code">
         <SimpleValue>FRE</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Free</SimpleValue>
       </Value>
     </Row>
@@ -231,7 +231,7 @@
       <Value ColumnRef="code">
         <SimpleValue>GCN</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>General construction tax</SimpleValue>
       </Value>
     </Row>
@@ -239,7 +239,7 @@
       <Value ColumnRef="code">
         <SimpleValue>GST</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Goods and services tax</SimpleValue>
       </Value>
     </Row>
@@ -247,7 +247,7 @@
       <Value ColumnRef="code">
         <SimpleValue>ILL</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Illuminants tax</SimpleValue>
       </Value>
     </Row>
@@ -255,7 +255,7 @@
       <Value ColumnRef="code">
         <SimpleValue>IMP</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Import tax</SimpleValue>
       </Value>
     </Row>
@@ -263,7 +263,7 @@
       <Value ColumnRef="code">
         <SimpleValue>IND</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Individual tax</SimpleValue>
       </Value>
     </Row>
@@ -271,7 +271,7 @@
       <Value ColumnRef="code">
         <SimpleValue>LAC</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Business license fee</SimpleValue>
       </Value>
     </Row>
@@ -279,7 +279,7 @@
       <Value ColumnRef="code">
         <SimpleValue>LCN</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Local construction tax</SimpleValue>
       </Value>
     </Row>
@@ -287,7 +287,7 @@
       <Value ColumnRef="code">
         <SimpleValue>LDP</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Light dues payable</SimpleValue>
       </Value>
     </Row>
@@ -295,7 +295,7 @@
       <Value ColumnRef="code">
         <SimpleValue>LOC</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Local sales tax</SimpleValue>
       </Value>
     </Row>
@@ -303,7 +303,7 @@
       <Value ColumnRef="code">
         <SimpleValue>LST</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Lust tax</SimpleValue>
       </Value>
     </Row>
@@ -311,7 +311,7 @@
       <Value ColumnRef="code">
         <SimpleValue>MCA</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Monetary compensatory amount</SimpleValue>
       </Value>
     </Row>
@@ -319,7 +319,7 @@
       <Value ColumnRef="code">
         <SimpleValue>MCD</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Miscellaneous cash deposit</SimpleValue>
       </Value>
     </Row>
@@ -327,7 +327,7 @@
       <Value ColumnRef="code">
         <SimpleValue>OTH</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Other taxes</SimpleValue>
       </Value>
     </Row>
@@ -335,7 +335,7 @@
       <Value ColumnRef="code">
         <SimpleValue>PDB</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Provisional duty bond</SimpleValue>
       </Value>
     </Row>
@@ -343,7 +343,7 @@
       <Value ColumnRef="code">
         <SimpleValue>PDC</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Provisional duty cash</SimpleValue>
       </Value>
     </Row>
@@ -351,7 +351,7 @@
       <Value ColumnRef="code">
         <SimpleValue>PRF</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Preference duty</SimpleValue>
       </Value>
     </Row>
@@ -359,7 +359,7 @@
       <Value ColumnRef="code">
         <SimpleValue>SCN</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Special construction tax</SimpleValue>
       </Value>
     </Row>
@@ -367,7 +367,7 @@
       <Value ColumnRef="code">
         <SimpleValue>SSS</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Shifted social securities</SimpleValue>
       </Value>
     </Row>
@@ -375,7 +375,7 @@
       <Value ColumnRef="code">
         <SimpleValue>STT</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>State/provincial sales tax</SimpleValue>
       </Value>
     </Row>
@@ -383,7 +383,7 @@
       <Value ColumnRef="code">
         <SimpleValue>SUP</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Suspended duty</SimpleValue>
       </Value>
     </Row>
@@ -391,7 +391,7 @@
       <Value ColumnRef="code">
         <SimpleValue>SUR</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Surtax</SimpleValue>
       </Value>
     </Row>
@@ -399,7 +399,7 @@
       <Value ColumnRef="code">
         <SimpleValue>SWT</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Shifted wage tax</SimpleValue>
       </Value>
     </Row>
@@ -407,7 +407,7 @@
       <Value ColumnRef="code">
         <SimpleValue>TAC</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Alcohol mark tax</SimpleValue>
       </Value>
     </Row>
@@ -415,7 +415,7 @@
       <Value ColumnRef="code">
         <SimpleValue>TOT</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Total</SimpleValue>
       </Value>
     </Row>
@@ -423,7 +423,7 @@
       <Value ColumnRef="code">
         <SimpleValue>TOX</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Turnover tax</SimpleValue>
       </Value>
     </Row>
@@ -431,7 +431,7 @@
       <Value ColumnRef="code">
         <SimpleValue>TTA</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Tonnage taxes</SimpleValue>
       </Value>
     </Row>
@@ -439,7 +439,7 @@
       <Value ColumnRef="code">
         <SimpleValue>VAD</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Valuation deposit</SimpleValue>
       </Value>
     </Row>
@@ -447,7 +447,7 @@
       <Value ColumnRef="code">
         <SimpleValue>VAT</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Value added tax</SimpleValue>
       </Value>
     </Row>

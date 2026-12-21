@@ -39,10 +39,10 @@
         <SimpleValue>OBJ</SimpleValue>
       </Value>
       <Value ColumnRef="nombre">
-        <SimpleValue>Objetivo</SimpleValue>
+        <SimpleValue>Cuantificables Autom&#225;ticamente</SimpleValue>
       </Value>
       <Value ColumnRef="name">
-        <SimpleValue>Objective</SimpleValue>
+        <SimpleValue>Automatically evaluated</SimpleValue>
       </Value>
     </Row>
     <Row>
@@ -50,10 +50,10 @@
         <SimpleValue>SUBJ</SimpleValue>
       </Value>
       <Value ColumnRef="nombre">
-        <SimpleValue>Subjetivo</SimpleValue>
+        <SimpleValue>Juicio de Valor</SimpleValue>
       </Value>
       <Value ColumnRef="name">
-        <SimpleValue>Subjective</SimpleValue>
+        <SimpleValue>Not automatically evaluated</SimpleValue>
       </Value>
     </Row>
   </SimpleCodeList>

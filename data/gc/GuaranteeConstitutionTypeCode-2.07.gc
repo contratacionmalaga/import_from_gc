@@ -14,10 +14,10 @@
 		<LongName xml:lang="en">Guarantee Constitution Type Code</LongName>
 		<LongName xml:lang="es">Código de Forma de Constitución de una Garantía</LongName>
 		<LongName Identifier="listID">DGPE 15</LongName>
-		<Version>2.06</Version>
+		<Version>2.07</Version>
 		<CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:GuaranteeConstitutionTypeCode</CanonicalUri>
-		<CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:GuaranteeConstitutionTypeCode-2.06</CanonicalVersionUri>
-		<LocationUri>http://contrataaciondelestado.es/codice/cl/2.06/GuaranteeConstitutionTypeCode-2.06.gc</LocationUri>
+		<CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:GuaranteeConstitutionTypeCode-2.07</CanonicalVersionUri>
+		<LocationUri>http://contrataciondelestado.es/codice/cl/2.07/GuaranteeConstitutionTypeCode-2.07.gc</LocationUri>
 		<Agency>
 			<LongName xml:lang="es">Direccion General del Patrimonio del Estado</LongName>
 		</Agency>
@@ -87,6 +87,14 @@
 			</Value>
 			<Value ColumnRef="nombre">
 				<SimpleValue>Depósito en efectivo</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>7</SimpleValue>
+			</Value>
+			<Value ColumnRef="nombre">
+				<SimpleValue>Consignación por expropiación forzosa en efectivo</SimpleValue>
 			</Value>
 		</Row>
 	</SimpleCodeList>

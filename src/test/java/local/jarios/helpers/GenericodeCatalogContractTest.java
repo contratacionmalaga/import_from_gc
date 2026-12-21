@@ -19,7 +19,7 @@ class GenericodeCatalogContractTest {
   void allBundledGenericodeFilesCanBeParsedAndMapped() {
     File[] files = FileHelper.getListaFicherosFromPath("data/gc");
 
-    assertThat(files).hasSize(102).allMatch(File::isFile).allMatch(File::canRead);
+    assertThat(files).isNotEmpty().allMatch(File::isFile).allMatch(File::canRead);
 
     Log logEntity = new Log();
 

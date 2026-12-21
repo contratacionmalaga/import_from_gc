@@ -10,10 +10,10 @@
   <Identification>
     <ShortName>TenderingProcessCode</ShortName>
     <LongName>Tipos de Procedimientos de Contrataci&#243;n en el Sector P&#250;blico</LongName>
-    <Version>2.08</Version>
+    <Version>2.13</Version>
     <CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:TenderingProcessCode</CanonicalUri>
-    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:TenderingProcessCode-2.08</CanonicalVersionUri>
-    <LocationUri>http://contrataciondelestado.es/codice/cl/2.08/TenderingProcessCode-2.08.gc</LocationUri>
+    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:TenderingProcessCode-2.13</CanonicalVersionUri>
+    <LocationUri>http://contrataciondelestado.es/codice/cl/2.13/TenderingProcessCode-2.13.gc</LocationUri>
   </Identification>
   <ColumnSet>
     <Column Id="code" Use="required">
@@ -190,6 +190,18 @@
 		<SimpleValue>Licitaci&#243;n con negociaci&#243;n</SimpleValue>
 	  </Value>
 	</Row>
+	
+    <Row>
+	  <Value ColumnRef="code">
+		<SimpleValue>14</SimpleValue>
+	  </Value>
+	  <Value ColumnRef="nombre">
+		<SimpleValue>Abierto simplificado abreviado</SimpleValue>
+	  </Value>
+	  <Value ColumnRef="name">
+		<SimpleValue>Abierto simplificado abreviado</SimpleValue>
+	  </Value>
+	</Row>	
     
     <Row>
       <Value ColumnRef="code">

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+
+		  CODICE2 Genericode File ContractModificationPartyReasonCode
+          Dirección General del Patrimonio del Estado
+		  
+
+     -->
+<gc:CodeList xsi:schemaLocation="http://docs.oasis-open.org/codelist/ns/genericode/1.0/ http://docs.oasis-open.org/codelist/cs-genericode-1.0/xsd/genericode.xsd" xmlns:gc="http://docs.oasis-open.org/codelist/ns/genericode/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Identification>
+    <ShortName>ContractModificationPartyReasonCode</ShortName>
+    <LongName>Motivos del cambio de contratista</LongName>
+    <Version>2.13</Version>
+    <CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:ContractModificationPartyReasonCode</CanonicalUri>
+    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:ContractModificationPartyReasonCode-2.13</CanonicalVersionUri>
+    <LocationUri>http://contrataciondelestado.es/codice/cl/2.13/ContractModificationPartyReasonCode-2.13.gc</LocationUri>
+  </Identification>
+  <ColumnSet>
+    <Column Id="code" Use="required">
+      <ShortName>Code</ShortName>
+      <Data Type="normalizedString"/>
+    </Column>
+    <Column Id="nombre" Use="optional">
+      <ShortName>Nombre</ShortName>
+      <Data Type="string" Lang="es"/>
+    </Column>
+    <Column Id="name" Use="optional">
+      <ShortName>Name</ShortName>
+      <Data Type="string" Lang="en"/>
+    </Column>
+    <Key Id="codeKey">
+      <ShortName>CodeKey</ShortName>
+      <ColumnRef Ref="code"/>
+    </Key>
+  </ColumnSet>
+  <SimpleCodeList>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>1</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Cesión del contrato por opción inequívoca prevista en los pliegos [artículo 43, apartado 1, letra d), inciso i), de la Directiva 2014/23/UE; artículo 72, apartado 1, letra d), inciso i), de la Directiva 2014/24/UE y artículo 89, apartado 1, letra d), inciso i), de la Directiva 2014/25/UE; artículo 214 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público]</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Assignment of the contract under an unequivocal option in the procurement documents [Article 43(1)(d)(i) of Directive 2014/23/EU; Article 72(1)(d)(i) of Directive 2014/24/EU and Article 89(1)(d)(i) of Directive 2014/25/EU; Article 214 of Spanish Law 9/2017 on Public Sector Contracts]</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>2</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Sucesión total o parcial del contratista inicial a raíz de una reestructuración empresarial, como fusión, escisión, aportación o transmisión de empresas o ramas de actividad [artículo 43, apartado 1, letra d), inciso ii), de la Directiva 2014/23/UE; artículo 72, apartado 1, letra d), inciso ii), de la Directiva 2014/24/UE y artículo 89, apartado 1, letra d), inciso ii), de la Directiva 2014/25/UE; artículo 98 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público]</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Universal or partial succession into the position of the initial contractor following corporate restructuring [Article 43(1)(d)(ii) of Directive 2014/23/EU; Article 72(1)(d)(ii) of Directive 2014/24/EU and Article 89(1)(d)(ii) of Directive 2014/25/EU; Article 98 of Spanish Law 9/2017 on Public Sector Contracts]</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>3</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Otros: cambios de razón social o NIF</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Other: change of company name or tax identification number (NIF)</SimpleValue>
+      </Value>
+    </Row>
+  </SimpleCodeList>
+</gc:CodeList>
