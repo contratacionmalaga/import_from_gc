@@ -1,6 +1,28 @@
-# Project exclude paths
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+/out/
+
+# Java y Maven
 /target/
-/.idea/
+*.class
+*.hprof
+/hs_err_pid*.log
+/replay_pid*.log
+/dependency-reduced-pom.xml
+pom.xml.releaseBackup
+release.properties
+
+# Ajustes locales y archivos del sistema
+/.env
+/settings.xml
+/.mnv/maven.config
+.DS_Store
+Thumbs.db
+
+# Archivos del proyecto
 /logs/
 /config/*
 !/config/checkstyle/
@@ -8,5 +30,3 @@
 properties/app.properties
 properties/bd.properties
 properties/mail.properties
-pom.xml.releaseBackup
-release.properties
