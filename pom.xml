@@ -8,7 +8,7 @@
     <relativePath>../jarios-parent/pom.xml</relativePath>
   </parent>
   <artifactId>import-from-gc</artifactId>
-  <version>6.4.0</version>
+  <version>6.4.1</version>
   <packaging>jar</packaging>
   <repositories>
     <repository>
@@ -42,10 +42,10 @@
     <final.name>${project.artifactId}-${version.trimmed}</final.name>
     <exec.mainClass>local.jarios.ImportFromGc</exec.mainClass>
     <!-- Las versiones de los helpers se eligen en cada importador desde jarios-parent 3.0.0. -->
-    <email-helper.version>6.6.0</email-helper.version>
-    <encrypt-helper.version>7.2.0</encrypt-helper.version>
-    <property-helper.version>6.2.0</property-helper.version>
-    <version-helper.version>6.3.0</version-helper.version>
+    <email-helper.version>6.6.1</email-helper.version>
+    <encrypt-helper.version>7.2.1</encrypt-helper.version>
+    <property-helper.version>6.2.1</property-helper.version>
+    <version-helper.version>6.3.1</version-helper.version>
     <checkstyle.max.violations>0</checkstyle.max.violations>
   </properties>
   <!-- Maven no propaga la gestión de las dependencias transitivas de Graph desde email-helper. -->
