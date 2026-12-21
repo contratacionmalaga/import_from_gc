@@ -15,7 +15,7 @@
     <Version>2.09</Version>
     <CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:PublicationTypeCode</CanonicalUri>
     <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:PublicationTypeCode-2.09</CanonicalVersionUri>
-    <LocationUri>https://contrataciondelsectorpublico.gob.es/codice/cl/2.09/PublicationTypeCode-2.09.gc</LocationUri>
+    <LocationUri>http://contrataciondelestado.es/codice/cl/2.09/PublicationTypeCode-2.09.gc</LocationUri>
   </Identification>
   <ColumnSet>
     <Column Id="code" Use="required">

@@ -6,9 +6,9 @@ Hibernate.
 
 ## Estado del proyecto
 
-- Version actual: **6.3.0**.
+- Version actual: **6.4.0**.
 - Java 21.
-- Maven Wrapper incluido con Maven 3.9.16 para builds reproducibles.
+- Maven Wrapper incluido con Maven 3.10.3 para builds reproducibles.
 - Hibernate con `hibernate.hbm2ddl.auto=validate` para evitar creacion o borrado
   automatico del esquema.
 - Parseo GC con Jakarta JAXB en Java 21.
@@ -16,6 +16,14 @@ Hibernate.
 - Dependencias privadas publicadas en GitHub Packages.
 - CI en GitHub Actions con build, tests, SpotBugs y OWASP Dependency Check.
 - Paquete de release automatico al publicar una etiqueta `v*` en GitHub.
+
+## Novedades de 6.4.0
+
+- Actualiza los catálogos GC y admite `name` cuando falta `nombre` o está vacío, como ocurre en `TaxCategoryID.gc` y `TaxSchemeID.gc`.
+- Usa `jarios-parent:3.0.1`, MariaDB Connector/J 4.0.0, Jackson 2.23.1, Logback 1.6.10 y JAXB Runtime 4.0.10.
+- Connector/J 4 verifica TLS por defecto. Comprueba la conexión de `properties/bd.properties` antes de arrancar el importador con el nuevo JAR.
+
+[Notas de actualización](docs/releases/v6.4.0/readme.md)
 
 ## Novedades de 6.3.0
 
@@ -191,7 +199,7 @@ dependencias. Puede iniciarse desde la carpeta que contiene `properties/` y
 `data/gc/`:
 
 ```powershell
-java -jar import-from-gc-6.3.0.jar
+java -jar import-from-gc-6.4.0.jar
 ```
 
 ## Logging
@@ -209,10 +217,11 @@ misma politica de retencion que `import_from_opendata`. Para fijar el identifica
 o el directorio de una ejecucion, utiliza `-Dgc.execution.id=...` o
 `-Dgc.log.path=...` antes de `-jar`.
 
-Ambos proyectos usan `jarios-parent:1.0.15` para alinear las versiones de las
-dependencias compartidas y los plugins Maven. GC incluye explicitamente
-`slf4j-api`, `logback-classic` y `log4j-to-slf4j` en el ejecutable. Los helpers
-tambien coinciden: encrypt 7.1.0, email 6.2.0, properties 6.1.0 y version 6.2.0.
+Ambos importadores usan `jarios-parent:3.0.1` para gestionar las dependencias
+compartidas y los plugins de Maven. Cada importador fija en su propio `pom.xml`
+las versiones de los cuatro helpers. Actualmente ambos usan `email-helper` 6.6.0,
+`encrypt-helper` 7.2.0, `properties-helper` 6.2.0 y `version-helper` 6.3.0.
+GC incluye explícitamente `slf4j-api`, `logback-classic` y `log4j-to-slf4j` en el ejecutable.
 El parseo GC conserva Jakarta JAXB 4; las dependencias Atom/CODICE y JAXB 2 del
 otro importador corresponden a su propio formato de entrada.
 
@@ -220,10 +229,10 @@ El workflow `Quality` ejecuta Spotless, Checkstyle y SpotBugs antes de integrar
 los cambios. OWASP Dependency Check dispone de su propio workflow semanal y
 de ejecucion manual.
 
-Para desplegar 6.3.0, utiliza `import-from-gc-6.3.0.jar`
-publicado en la release `v6.3.0`. Sustituye el JAR configurado en el servicio o
+Para desplegar 6.4.0, utiliza `import-from-gc-6.4.0.jar`
+una vez publicada la release `v6.4.0`. Sustituye el JAR configurado en el servicio o
 tarea de importacion, manteniendo sus ficheros de configuracion externos, y
-comprueba que el proceso utiliza ese archivo y muestra la version 6.3.0.
+comprueba que el proceso utiliza ese archivo y muestra la version 6.4.0.
 No se necesita migrar ni reescribir los identificadores existentes.
 
 ## Publicacion local automatica y versiones anteriores
@@ -234,7 +243,7 @@ Desde `C:\java\desarrollo\import-from-gc`, ejecuta:
 .\generar_ejecutables.ps1
 ```
 
-Compila con Java 21 y Maven 3.9.16 y, si la compilacion termina correctamente,
+Compila con Java 21 y Maven 3.10.3 y, si la compilacion termina correctamente,
 publica en `C:\java\ejecutables\import-from-opendata-gc-ejecutables`.
 Por defecto omite los tests, igual que el generador de OpenData. Usa
 `-SkipTests $false` para ejecutarlos, `-SkipClean` para omitir clean,

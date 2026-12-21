@@ -22,7 +22,11 @@
     </Column>
     <Column Id="nombre" Use="optional">
       <ShortName>Nombre</ShortName>
-      <Data Type="string"/>
+      <Data Type="string" Lang="es"/>
+    </Column>
+    <Column Id="name" Use="optional">
+      <ShortName>Name</ShortName>
+      <Data Type="string" Lang="en"/>
     </Column>
     <Key Id="codeKey">
       <ShortName>CodeKey</ShortName>
@@ -37,6 +41,9 @@
       <Value ColumnRef="nombre">
         <SimpleValue>Trabajos realizados</SimpleValue>
       </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Performed similar projects</SimpleValue>
+      </Value>
     </Row>
     <Row>
       <Value ColumnRef="code">
@@ -44,6 +51,9 @@
       </Value>
       <Value ColumnRef="nombre">
         <SimpleValue>T&#233;cnicos o unidades t&#233;cnicas </SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Technical units</SimpleValue>
       </Value>
     </Row>
     <Row>
@@ -53,6 +63,9 @@
       <Value ColumnRef="nombre">
         <SimpleValue>T&#237;tulos acad&#233;micos y profesionales del empresario y directivos, o responsables de la ejecuci&#243;n </SimpleValue>
       </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Academic and professionals</SimpleValue>
+      </Value>
     </Row>
     <Row>
       <Value ColumnRef="code">
@@ -60,6 +73,9 @@
       </Value>
       <Value ColumnRef="nombre">
         <SimpleValue>Medidas de gesti&#243;n medioambiental</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Environmental measures</SimpleValue>
       </Value>
     </Row>
     <Row>
@@ -69,6 +85,9 @@
       <Value ColumnRef="nombre">
         <SimpleValue>Plantilla media anual</SimpleValue>
       </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Average staff</SimpleValue>
+      </Value>
     </Row>
     <Row>
       <Value ColumnRef="code">
@@ -76,6 +95,9 @@
       </Value>
       <Value ColumnRef="nombre">
         <SimpleValue>Maquinaria, material y equipo t&#233;cnico para la ejecuci&#243;n del contrato</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Machinery, material and technical equipment to perform the project</SimpleValue>
       </Value>
     </Row>
     <Row>
@@ -85,6 +107,9 @@
       <Value ColumnRef="nombre">
         <SimpleValue>Instalaciones t&#233;cnicas y medidas para garantizar la calidad</SimpleValue>
       </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Technical instalations and measures to guarantee the quality</SimpleValue>
+      </Value>
     </Row>
     <Row>
       <Value ColumnRef="code">
@@ -92,6 +117,9 @@
       </Value>
       <Value ColumnRef="nombre">
         <SimpleValue>Control por la entidad contratante sobre la capacidad del empresario</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Control measures on the capability of the tenderer</SimpleValue>
       </Value>
     </Row>
     <Row>
@@ -101,6 +129,9 @@
       <Value ColumnRef="nombre">
         <SimpleValue>Muestras, descripciones y fotograf&#237;as de los productos a suministrar</SimpleValue>
       </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Samples, descriptions and pictures of the products to provide</SimpleValue>
+      </Value>
     </Row>
     <Row>
       <Value ColumnRef="code">
@@ -108,6 +139,9 @@
       </Value>
       <Value ColumnRef="nombre">
         <SimpleValue>Certificados de control de calidad expedidos por los institutos o servicios oficiales</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Quality control certificates</SimpleValue>
       </Value>
     </Row>
     <Row>
@@ -117,6 +151,9 @@
       <Value ColumnRef="nombre">
         <SimpleValue>Indicaci&#243;n de la parte del contrato que se pretende subcontratar</SimpleValue>
       </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Indicate which part of the contract is planned to be subcontracted</SimpleValue>
+      </Value>
     </Row>
     <Row>
       <Value ColumnRef="code">
@@ -124,6 +161,9 @@
       </Value>
       <Value ColumnRef="nombre">
         <SimpleValue>Otros</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Others</SimpleValue>
       </Value>
     </Row>
   </SimpleCodeList>

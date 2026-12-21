@@ -54,6 +54,22 @@ class MapperRegistroGcFromCodeListTest {
   }
 
   @Test
+  void usesNameOnlyWhenNombreIsMissingOrBlank() {
+    CodeList codeList =
+        codeListWithRows(
+            row(value("code", "A"), value("name", "Mixed tax rate")),
+            row(value("code", "B"), value("nombre", " "), value("name", "Lower rate")),
+            row(value("code", "C"), value("nombre", "Exento"), value("name", "Exempt")));
+
+    var registros =
+        MapperRegistroGcFromCodeList.getListRegistroGcFromCodeList(codeList, UUID.randomUUID());
+
+    assertThat(registros)
+        .extracting("nombre")
+        .containsExactly("Mixed tax rate", "Lower rate", "Exento");
+  }
+
+  @Test
   void skipsRowsWithoutRequiredValues() {
     CodeList codeList =
         codeListWithRows(

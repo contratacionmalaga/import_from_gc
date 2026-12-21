@@ -10,10 +10,10 @@
   <Identification>
     <ShortName>PreliminaryMarketConsultationDocument</ShortName>
     <LongName>0.0</LongName>
-    <Version>2.08</Version>
+    <Version>2.09</Version>
     <CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:PreliminaryMarketConsultationDocument</CanonicalUri>
-    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:PreliminaryMarketConsultationDocument-2.08</CanonicalVersionUri>
-    <LocationUri>http://contrataciondelestado.es/codice/cl/2.08/PreliminaryMarketConsultationDocument-2.08.gc</LocationUri>
+    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:PreliminaryMarketConsultationDocument-2.09</CanonicalVersionUri>
+    <LocationUri>http://contrataciondelestado.es/codice/cl/2.09/PreliminaryMarketConsultationDocument-2.09.gc</LocationUri>
   </Identification>
   <ColumnSet>
     <Column Id="code" Use="required">

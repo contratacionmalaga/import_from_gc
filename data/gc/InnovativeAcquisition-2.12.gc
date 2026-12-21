@@ -39,7 +39,7 @@
         <SimpleValue>proc-innov</SimpleValue>
       </Value>
       <Value ColumnRef="nombre">
-        <SimpleValue>Las obras, los suministros o los servicios contratados implican la innovaciÃ³n de procesos.</SimpleValue>
+        <SimpleValue>Las obras, los suministros o los servicios contratados implican la innovaci&#243;n de procesos.</SimpleValue>
       </Value>
       <Value ColumnRef="name">
         <SimpleValue>The procured works, supplies, or services entail process innovation</SimpleValue>
@@ -50,7 +50,7 @@
         <SimpleValue>prod-innov</SimpleValue>
       </Value>
       <Value ColumnRef="nombre">
-        <SimpleValue>Las obras, los suministros o los servicios contratados implican la innovaciÃ³n de productos.</SimpleValue>
+        <SimpleValue>Las obras, los suministros o los servicios contratados implican la innovaci&#243;n de productos.</SimpleValue>
       </Value>
       <Value ColumnRef="name">
         <SimpleValue>The procured works, supplies, or services entail product innovation</SimpleValue>
@@ -61,7 +61,7 @@
         <SimpleValue>rd-act</SimpleValue>
       </Value>
       <Value ColumnRef="nombre">
-        <SimpleValue>Las obras, suministros o servicios contratados incluyen actividades de investigaciÃ³n y desarrollo.</SimpleValue>
+        <SimpleValue>Las obras, suministros o servicios contratados incluyen actividades de investigaci&#243;n y desarrollo.</SimpleValue>
       </Value>
       <Value ColumnRef="name">
         <SimpleValue>The procured works, supplies or services involve research and development activities.</SimpleValue>
@@ -72,7 +72,7 @@
         <SimpleValue>mar-nov</SimpleValue>
       </Value>
       <Value ColumnRef="nombre">
-        <SimpleValue>Las obras, suministros o servicios contratados son novedosos o mejoran significativamente en comparaciÃ³n con otras obras, suministros o servicios ya presentes en el mercado.</SimpleValue>
+        <SimpleValue>Las obras, suministros o servicios contratados son novedosos o mejoran significativamente en comparaci&#243;n con otras obras, suministros o servicios ya presentes en el mercado.</SimpleValue>
       </Value>
       <Value ColumnRef="name">
         <SimpleValue>The procured works, supplies or services are novel or significantly improved compared to other works, supplies, or services already on the market.</SimpleValue>

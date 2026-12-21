@@ -2,18 +2,18 @@
 <!-- 
 
 		CODICE2 Genericode File TenderingNoticeTypeCode
-		Direccion General del Patrimonio del Estado
+		Dirección General del Patrimonio del Estado
 		  
 
      -->
 <gc:CodeList xsi:schemaLocation="http://docs.oasis-open.org/codelist/ns/genericode/1.0/ http://docs.oasis-open.org/codelist/cs-genericode-1.0/xsd/genericode.xsd" xmlns:gc="http://docs.oasis-open.org/codelist/ns/genericode/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<Identification>
 		<ShortName>TenderingNoticeTypeCode</ShortName>
-		<LongName>Codigos de Tipos de Anuncios Publicados</LongName>
-		<Version>2.11</Version>
+		<LongName>Códigos de Tipos de Anuncios Publicados</LongName>
+		<Version>2.13</Version>
 		<CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:TenderingNoticeTypeCode</CanonicalUri>
-		<CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:TenderingNoticeTypeCode-2.08</CanonicalVersionUri>
-		<LocationUri>http://contrataciondelestado.es/codice/cl/2.11/TenderingNoticeTypeCode-2.11.gc</LocationUri>
+		<CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:TenderingNoticeTypeCode-2.13</CanonicalVersionUri>
+		<LocationUri>http://contrataciondelestado.es/codice/cl/2.13/TenderingNoticeTypeCode-2.13.gc</LocationUri>
 	</Identification>
 	<ColumnSet>
 		<Column Id="code" Use="required">
@@ -268,6 +268,22 @@
 			</Value>
 			<Value ColumnRef="nombre">
 				<SimpleValue>Anulación de Anuncio de Prórroga de Encargo</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>DOC_CRN</SimpleValue>
+			</Value>
+			<Value ColumnRef="nombre">
+				<SimpleValue>Anuncio de Prórroga de Contrato</SimpleValue>
+			</Value>
+		</Row>
+		<Row>
+			<Value ColumnRef="code">
+				<SimpleValue>ANUL_CRN</SimpleValue>
+			</Value>
+			<Value ColumnRef="nombre">
+				<SimpleValue>Anulación de Anuncio de Prórroga de Contrato</SimpleValue>
 			</Value>
 		</Row>
 	</SimpleCodeList>

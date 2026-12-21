@@ -16,7 +16,7 @@
 		<Version>2.04</Version>
 		<CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:SyndicationContractFolderStatusCode</CanonicalUri>
 		<CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:SyndicationContractFolderStatusCode-2.04</CanonicalVersionUri>
-		<LocationUri>https://contrataciondelestado.es/codice/cl/2.04/ContractFolderStatusCode-2.04.gc</LocationUri>
+		<LocationUri>http://contrataciondelestado.es/codice/cl/2.04/SyndicationContractFolderStatusCode-2.04.gc</LocationUri>
 		<Agency>
 			<LongName xml:lang="es">Direccion General del Patrimonio del Estado</LongName>
 		</Agency>

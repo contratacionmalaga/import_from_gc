@@ -12,7 +12,7 @@
     <LongName>Motivo de no adjudicación</LongName>
     <Version>2.10</Version>
     <CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:NotAwardedReason</CanonicalUri>
-    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:NotAwardedReason-2.10.gc</CanonicalVersionUri>
+    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:NotAwardedReason-2.10</CanonicalVersionUri>
     <LocationUri>http://contrataciondelestado.es/codice/cl/2.10/NotAwardedReason-2.10.gc</LocationUri>
   </Identification>
   <ColumnSet>

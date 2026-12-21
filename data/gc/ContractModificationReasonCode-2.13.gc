@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+
+		  CODICE2 Genericode File ContractModificationReasonCode
+          Dirección General del Patrimonio del Estado
+		  
+
+     -->
+<gc:CodeList xsi:schemaLocation="http://docs.oasis-open.org/codelist/ns/genericode/1.0/ http://docs.oasis-open.org/codelist/cs-genericode-1.0/xsd/genericode.xsd" xmlns:gc="http://docs.oasis-open.org/codelist/ns/genericode/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Identification>
+    <ShortName>ContractModificationReasonCode</ShortName>
+    <LongName>Condiciones de Modificación</LongName>
+    <Version>2.13</Version>
+    <CanonicalUri>urn:dgpe:names:specification:codice:codelist:gc:ContractModificationReasonCode</CanonicalUri>
+    <CanonicalVersionUri>urn:dgpe:names:specification:codice:codelist:gc:ContractModificationReasonCode-2.13</CanonicalVersionUri>
+    <LocationUri>http://contrataciondelestado.es/codice/cl/2.13/ContractModificationReasonCode-2.13.gc</LocationUri>
+  </Identification>
+  <ColumnSet>
+    <Column Id="code" Use="required">
+      <ShortName>Code</ShortName>
+      <Data Type="normalizedString"/>
+    </Column>
+    <Column Id="nombre" Use="optional">
+      <ShortName>Nombre</ShortName>
+      <Data Type="string" Lang="es"/>
+    </Column>
+    <Column Id="name" Use="optional">
+      <ShortName>Name</ShortName>
+      <Data Type="string" Lang="en"/>
+    </Column>
+    <Key Id="codeKey">
+      <ShortName>CodeKey</ShortName>
+      <ColumnRef Ref="code"/>
+    </Key>
+  </ColumnSet>
+  <SimpleCodeList>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>1</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Necesidad de obras, servicios o suministros adicionales, a cargo del contratista/concesionario inicial [artículo 43, apartado 1, letra b), de la Directiva 2014/23/UE; artículo 72, apartado 1, letra b), de la Directiva 2014/24/UE y artículo 89, apartado 1, letra b), de la Directiva 2014/25/UE]</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Need for additional works, services or supplies by the original contractor [Article 43(1)(b) of Directive 2014/23/EU; Article 72(1)(b) of Directive 2014/24/EU and Article 89(1)(b) of Directive 2014/25/EU]</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>2</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Necesidad de modificación derivada de circunstancias que un poder adjudicador diligente no podría prever [artículo 43, apartado 1, letra c), de la Directiva 2014/23/UE; artículo 72, apartado 1, letra c), de la Directiva 2014/24/UE y artículo 89, apartado 1, letra c), de la Directiva 2014/25/UE]</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Need for modifications because of circumstances which a diligent buyer could not predict [Article 43(1)(c) of Directive 2014/23/EU; Article 72(1)(c) of Directive 2014/24/EU and Article 89(1)(c) of Directive 2014/25/EU]</SimpleValue>
+      </Value>      
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>3</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Necesidad de modificación prevista en los pliegos, en cláusulas de revisión, incluidas las de revisión de precios, u opciones [artículo 43, apartado 1, letra a), de la Directiva 2014/23/UE; artículo 72, apartado 1, letra a), de la Directiva 2014/24/UE y artículo 89, apartado 1, letra a), de la Directiva 2014/25/UE]</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Modifications provided for in the procurement documents, in review clauses, including price revision clauses, or options [Article 43(1)(a) of Directive 2014/23/EU; Article 72(1)(a) of Directive 2014/24/EU and Article 89(1)(a) of Directive 2014/25/EU]</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>4</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Necesidad de modificación derivada de la existencia de un nuevo contratista en sustitución del designado como adjudicatario como consecuencia de una opción o cláusula de revisión o de una reestructuración empresarial [artículo 43, apartado 1, letra d), de la Directiva 2014/23/UE; artículo 72, apartado 1, letra d), de la Directiva 2014/24/UE y artículo 89, apartado 1, letra d), de la Directiva 2014/25/UE]</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Modifications where a new contractor replaces the one initially awarded as a consequence of an option or review clause or of corporate restructuring [Article 43(1)(d) of Directive 2014/23/EU; Article 72(1)(d) of Directive 2014/24/EU and Article 89(1)(d) of Directive 2014/25/EU]</SimpleValue>
+      </Value>
+    </Row>
+    <Row>
+      <Value ColumnRef="code">
+        <SimpleValue>5</SimpleValue>
+      </Value>
+      <Value ColumnRef="nombre">
+        <SimpleValue>Necesidad de modificación no sustancial [artículo 43, apartado 1, letra e), de la Directiva 2014/23/UE; artículo 72, apartado 1, letra e), de la Directiva 2014/24/UE y artículo 89, apartado 1, letra e), de la Directiva 2014/25/UE]</SimpleValue>
+      </Value>
+      <Value ColumnRef="name">
+        <SimpleValue>Modifications that are not substantial [Article 43(1)(e) of Directive 2014/23/EU; Article 72(1)(e) of Directive 2014/24/EU and Article 89(1)(e) of Directive 2014/25/EU]</SimpleValue>
+      </Value>
+    </Row>
+  </SimpleCodeList>
+</gc:CodeList>

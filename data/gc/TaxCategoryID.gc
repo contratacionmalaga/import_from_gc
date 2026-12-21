@@ -31,7 +31,7 @@
       <Value ColumnRef="code">
         <SimpleValue>A</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Mixed tax rate</SimpleValue>
       </Value>
     </Row>
@@ -39,7 +39,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AA</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Lower rate</SimpleValue>
       </Value>
     </Row>
@@ -47,7 +47,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AB</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Exempt for resale</SimpleValue>
       </Value>
     </Row>
@@ -55,7 +55,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AC</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Value Added Tax (VAT) not now due for payment</SimpleValue>
       </Value>
     </Row>
@@ -63,7 +63,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AD</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Value Added Tax (VAT) due from a previous invoice</SimpleValue>
       </Value>
     </Row>
@@ -71,7 +71,7 @@
       <Value ColumnRef="code">
         <SimpleValue>AE</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>VAT Reverse Charge</SimpleValue>
       </Value>
     </Row>
@@ -79,7 +79,7 @@
       <Value ColumnRef="code">
         <SimpleValue>B</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Transferred (VAT)</SimpleValue>
       </Value>
     </Row>
@@ -87,7 +87,7 @@
       <Value ColumnRef="code">
         <SimpleValue>C</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Duty paid by supplier</SimpleValue>
       </Value>
     </Row>
@@ -95,7 +95,7 @@
       <Value ColumnRef="code">
         <SimpleValue>E</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Exempt from tax</SimpleValue>
       </Value>
     </Row>
@@ -103,7 +103,7 @@
       <Value ColumnRef="code">
         <SimpleValue>G</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Free export item, tax not charged</SimpleValue>
       </Value>
     </Row>
@@ -111,7 +111,7 @@
       <Value ColumnRef="code">
         <SimpleValue>H</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Higher rate</SimpleValue>
       </Value>
     </Row>
@@ -119,7 +119,7 @@
       <Value ColumnRef="code">
         <SimpleValue>O</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Services outside scope of tax</SimpleValue>
       </Value>
     </Row>
@@ -127,7 +127,7 @@
       <Value ColumnRef="code">
         <SimpleValue>S</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Standard rate</SimpleValue>
       </Value>
     </Row>
@@ -135,7 +135,7 @@
       <Value ColumnRef="code">
         <SimpleValue>Z</SimpleValue>
       </Value>
-      <Value ColumnRef="nombre">
+      <Value ColumnRef="name">
         <SimpleValue>Zero rated goods</SimpleValue>
       </Value>
     </Row>
