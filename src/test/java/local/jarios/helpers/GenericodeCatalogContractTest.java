@@ -46,10 +46,9 @@ class GenericodeCatalogContractTest {
     assertThat(registros)
         .as("registros for %s", file.getName())
         .isNotEmpty()
-        .allSatisfy(
-            registro -> {
-              assertThat(registro.getCode()).isNotBlank();
-              assertThat(registro.getNombre()).isNotBlank();
-            });
+        .allSatisfy(registro -> {
+          assertThat(registro.getCode()).isNotBlank();
+          assertThat(registro.getNombre()).isNotBlank();
+        });
   }
 }

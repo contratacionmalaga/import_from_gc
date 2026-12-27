@@ -45,12 +45,11 @@ class MapperRegistroGcFromCodeListTest {
 
     assertThat(registros)
         .singleElement()
-        .satisfies(
-            registro -> {
-              assertThat(registro.getCode()).isEqualTo("A");
-              assertThat(registro.getNombre()).isEqualTo("Activo");
-              assertThat(registro.getLogId()).isEqualTo(logId);
-            });
+        .satisfies(registro -> {
+          assertThat(registro.getCode()).isEqualTo("A");
+          assertThat(registro.getNombre()).isEqualTo("Activo");
+          assertThat(registro.getLogId()).isEqualTo(logId);
+        });
   }
 
   @Test
@@ -82,11 +81,10 @@ class MapperRegistroGcFromCodeListTest {
 
     assertThat(registros)
         .singleElement()
-        .satisfies(
-            registro -> {
-              assertThat(registro.getCode()).isEqualTo("B");
-              assertThat(registro.getNombre()).isEqualTo("Borrador");
-            });
+        .satisfies(registro -> {
+          assertThat(registro.getCode()).isEqualTo("B");
+          assertThat(registro.getNombre()).isEqualTo("Borrador");
+        });
   }
 
   @Test
